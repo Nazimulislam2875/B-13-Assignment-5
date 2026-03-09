@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Issues Tracker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+  <div class="bg-white rounded-2xl shadow-lg w-full max-w-md px-10 py-10">
+
+   
+    <div class="flex flex-col items-center mb-8">
+      <div class="mb-4 w-16 h-16 rounded-full bg-gray-900 flex items-center justify-center overflow-hidden">
+        <img src="assets/github-logo.png" alt="GitHub Logo" class="w-10 h-10 object-contain mix-blend-screen" />
+      </div>
+      <h1 class="text-xl font-bold text-gray-900 mb-1">GitHub Issues Tracker</h1>
+      <p class="text-sm text-gray-500">Sign in to manage your issues</p>
+    </div>
+
+    
+    <div id="login-error" class="hidden bg-red-50 border border-red-200 text-red-600 text-sm rounded-lg px-4 py-3 mb-4">
+      ❌ Invalid username or password. Please try again.
+    </div>
+
+   
+    <div class="mb-4">
+      <label class="block text-sm font-medium text-gray-700 mb-1">Username</label>
+      <input id="inp-username" type="text" placeholder="Enter Username"
+        class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm text-gray-800 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition bg-white" />
+      <p class="text-indigo-500 text-xs mt-1">Default: admin</p>
+    </div>
+
+   
+    <div class="mb-5">
+      <label class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+      <input id="inp-password" type="password" placeholder="Enter Password"
+        class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm text-gray-800 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition bg-white" />
+      <p class="text-indigo-500 text-xs mt-1">Default: admin123</p>
+    </div>
+
+    
+    <button onclick="handleLogin()"
+      class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm py-3 rounded-lg transition">
+      Sign In
+    </button>
+
+   
+    <div class="flex items-center gap-3 my-5">
+      <div class="flex-1 h-px bg-gray-200"></div>
+      <span class="text-gray-400 text-xs">OR</span>
+      <div class="flex-1 h-px bg-gray-200"></div>
+    </div>
+
+    
+    <p class="text-center text-xs text-gray-400 mb-2">Demo Credentials:</p>
+    <div class="bg-gray-50 border border-gray-200 rounded-lg py-3 px-4 text-center text-sm text-gray-600 leading-7">
+      <p><span class="font-semibold text-gray-900">Username:</span> admin</p>
+      <p><span class="font-semibold text-gray-900">Password:</span> admin123</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
